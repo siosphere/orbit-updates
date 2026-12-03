@@ -4,6 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Orbit updates</title>
     <item>
+      <title>Orbit 2026.12.3.2027 — Windows preview</title>
+      <pubDate>Thu, 03 Dec 2026 20:27:00 +0000</pubDate>
+      <sparkle:version>202612032027</sparkle:version>
+      <sparkle:shortVersionString>2026.12.3.2027</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0.19041</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/windows-v202612032027</sparkle:releaseNotesLink>
+      <orbit:note scope="all">Typing a site's address now autocompletes it even when the site redirects you elsewhere, such as steampowered.com.</orbit:note>
+      <orbit:note scope="all">Tabs and favorites now show site icons in SVG, multi-size ICO, WebP, GIF and other formats, and try the next icon if one fails.</orbit:note>
+      <orbit:note>On Windows, the "See All Changes" and "View Release" buttons on sidebar cards now fill the card width, with padding on both sides.</orbit:note>
+      <orbit:note>On Windows, closing Settings now returns focus to the Orbit window that opened it, instead of jumping to another app.</orbit:note>
+      <orbit:note>In full screen on Windows, moving the mouse to the left or top edge now slides out the sidebar over a page.</orbit:note>
+      <orbit:note>Windows command bar now takes on a site's brand colours, with an entry burst, when you press Tab to search that site.</orbit:note>
+      <orbit:chromium>156.0.8078.100</orbit:chromium>
+      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612032027/Orbit-2026.12.3.2027-windows-x64-setup.exe" length="149913680" type="application/octet-stream" sparkle:edSignature="0ff5O8ITyH9njxeWcwyDlcM3WLrQqI4lDXFs0T1rrMxMUXzTdwM1GCBZntznQjasNgSBNY3k1S0pRMzT7bcKBQ==" sparkle:os="windows-x64"></enclosure>
+    </item>
+    <item>
       <title>Orbit 2026.12.2.2140 — Windows preview</title>
       <pubDate>Wed, 02 Dec 2026 21:40:00 +0000</pubDate>
       <sparkle:version>202612022140</sparkle:version>
@@ -107,19 +123,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <orbit:chromium>156.0.8078.100</orbit:chromium>
       <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202611271303/Orbit-2026.11.27.1303-windows-x64-setup.exe" length="149820866" type="application/octet-stream" sparkle:edSignature="qtOLjlBosPBryQQ/1Wd6X/dwZQ133I7M2/GPr75Y24Rvr3F7+yNiMGOJAHHqjhfXi90ddeiebVR4ZLVeFJRjDg==" sparkle:os="windows-x64"></enclosure>
     </item>
-    <item>
-      <title>Orbit 2026.11.26.1716 — Windows preview (unsigned)</title>
-      <pubDate>Thu, 26 Nov 2026 17:16:00 +0000</pubDate>
-      <sparkle:version>202611261716</sparkle:version>
-      <sparkle:shortVersionString>2026.11.26.1716</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>10.0.19041</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/windows-v202611261716</sparkle:releaseNotesLink>
-      <orbit:note>Small fixes and improvements.</orbit:note>
-      <orbit:chromium>156.0.8078.100</orbit:chromium>
-      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202611261716/Orbit-2026.11.26.1716-windows-x64-setup.exe" length="149828279" type="application/octet-stream" sparkle:edSignature="i1251aEGcXbbWOEYKCu6l742tIYyiqcHkrDqAtQ2hNExWSpMPl4k6lJnVMPsGrOyDFyoFG/g7+ZhbfJbZIslDw==" sparkle:os="windows-x64"></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: nS8U5wEzZrQzgy5LNFmhs9BqDpygxBjm8Z/Hi7usgSXw0iiHTplK2Izl4DRl72NpiZHVW+G3Z1K5OMP1gAe+Dw==
-length: 11174
+edSignature: sDHhg+pmAV10zIq3Hs7zSPm+NXLQb2I+TI8BVVUb35h0D2dyqpez9tTfy6zrEz9sSKVw2tWqXNpdorcJFWuYDQ==
+length: 12027
 -->
