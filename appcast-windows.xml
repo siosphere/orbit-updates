@@ -4,6 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Orbit updates</title>
     <item>
+      <title>Orbit 2026.12.6.0806 for Windows</title>
+      <pubDate>Sun, 06 Dec 2026 08:06:00 +0000</pubDate>
+      <sparkle:version>202612060806</sparkle:version>
+      <sparkle:shortVersionString>2026.12.6.0806</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0.19041</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/windows-v202612060806</sparkle:releaseNotesLink>
+      <orbit:note>Imported Arc and Firefox tabs now keep their saved titles when the page has no title or fails to load.</orbit:note>
+      <orbit:chromium>156.0.8078.100</orbit:chromium>
+      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612060806/Orbit-2026.12.6.0806-windows-x64-setup.exe" length="150103720" type="application/octet-stream" sparkle:edSignature="Jx7cJlFEZhUzP6Wi38HlEBE9ESgxh9/8kIoeTdhSM5ddixHKdm0x9LwUBLJqSjfbIJIeZdiGUdP8DeopY/AdAg==" sparkle:os="windows-x64"></enclosure>
+    </item>
+    <item>
       <title>Orbit 2026.12.6.0032 for Windows</title>
       <pubDate>Sun, 06 Dec 2026 00:32:00 +0000</pubDate>
       <sparkle:version>202612060032</sparkle:version>
@@ -115,22 +126,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <orbit:chromium>156.0.8078.100</orbit:chromium>
       <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612022140/Orbit-2026.12.2.2140-windows-x64-setup.exe" length="149885344" type="application/octet-stream" sparkle:edSignature="c3E6mBQhY2ZphaDSzsGCw8OJzYrS1bFQxBx5frnpPnFa2GNJdJdMsV3OWyXh7eMKmDiuwJtEd2ia1ufJh26SBg==" sparkle:os="windows-x64"></enclosure>
     </item>
-    <item>
-      <title>Orbit 2026.12.2.0328 — Windows preview (unsigned)</title>
-      <pubDate>Wed, 02 Dec 2026 03:28:00 +0000</pubDate>
-      <sparkle:version>202612020328</sparkle:version>
-      <sparkle:shortVersionString>2026.12.2.0328</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>10.0.19041</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/windows-v202612020328</sparkle:releaseNotesLink>
-      <orbit:note scope="all">Tabs synced from another device no longer vanish or revert to an older version when a stale update arrives.</orbit:note>
-      <orbit:note>Cancelling a screenshot capture no longer copies to the clipboard, and capturing a tab no longer locks up the Windows app.</orbit:note>
-      <orbit:note>On Windows, swiping with two fingers on the touchpad now goes Back and Forward in the browser when Swipe Between Pages is on.</orbit:note>
-      <orbit:note>On Windows, a two-finger horizontal swipe over a page now goes Back or Forward, with an arrow showing the swipe.</orbit:note>
-      <orbit:chromium>156.0.8078.100</orbit:chromium>
-      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612020328/Orbit-2026.12.2.0328-windows-x64-setup.exe" length="149785756" type="application/octet-stream" sparkle:edSignature="/TznlITDPQSb1jedTnJzJ2Z4Ez2IAJT8vcUbqEFhhEe57QbIrclYvqa79mMSXHeY9JejNopfwxYvxwkFBvMTBA==" sparkle:os="windows-x64"></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: OF0ETH7Dte6oraK0eXMn0Dkv+cgaZw+FAMSExhE9NVWu3E5XfO0N0sWAoG2N6ItLiacLCWaRn4cThxK4FmnTCA==
-length: 13215
+edSignature: RZE1SUkh1ktAwcRcqO5lkkSv2L10s03zoMhQ8Df7P/Fu4SILAeWDYzslXSwd/BcFeBPmwwuPgY1PGYjn9t1WCg==
+length: 12724
 -->
