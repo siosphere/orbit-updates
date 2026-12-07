@@ -4,6 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Orbit updates</title>
     <item>
+      <title>Orbit 2026.12.7.2314 for Windows</title>
+      <pubDate>Mon, 07 Dec 2026 23:14:00 +0000</pubDate>
+      <sparkle:version>202612072314</sparkle:version>
+      <sparkle:shortVersionString>2026.12.7.2314</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0.19041</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/windows-v202612072314</sparkle:releaseNotesLink>
+      <orbit:note>On Windows, updating Orbit now shows an "Updating Orbit" window with a progress bar instead of Orbit silently disappearing.</orbit:note>
+      <orbit:chromium>156.0.8078.100</orbit:chromium>
+      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612072314/Orbit-2026.12.7.2314-windows-x64-setup.exe" length="150277696" type="application/octet-stream" sparkle:edSignature="knNJms82CJrA0YTGhnyfJ9mCimCHurtBTnMbqN7Ndjyog8F9wXLz7+LURSRqCVXK3EzWndvaWXPPFZlRznjmAQ==" sparkle:os="windows-x64"></enclosure>
+    </item>
+    <item>
       <title>Orbit 2026.12.7.0853 for Windows</title>
       <pubDate>Mon, 07 Dec 2026 08:53:00 +0000</pubDate>
       <sparkle:version>202612070853</sparkle:version>
@@ -105,23 +116,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <orbit:chromium>156.0.8078.100</orbit:chromium>
       <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612041518/Orbit-2026.12.4.1518-windows-x64-setup.exe" length="149967056" type="application/octet-stream" sparkle:edSignature="3r0iZs/T2awYhsn0VsjRQaOIY3LrUZhXGsbHT0ktRYgwiePmDHEOWwlLaj9QaNaYIn+12VVnWp1DyOIRg5SACg==" sparkle:os="windows-x64"></enclosure>
     </item>
-    <item>
-      <title>Orbit 2026.12.4.0445 for Windows</title>
-      <pubDate>Fri, 04 Dec 2026 04:45:00 +0000</pubDate>
-      <sparkle:version>202612040445</sparkle:version>
-      <sparkle:shortVersionString>2026.12.4.0445</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>10.0.19041</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/windows-v202612040445</sparkle:releaseNotesLink>
-      <orbit:note scope="all">You can now type "steam" in the address bar, press Tab, and search the Steam store directly.</orbit:note>
-      <orbit:note>Orbit for Windows is now offered as a regular release instead of being labeled a preview.</orbit:note>
-      <orbit:note>On Windows, space icons in the space bar, space header and icon picker now look sharp instead of blurry at every display scale.</orbit:note>
-      <orbit:note>On Windows, dragging a tab now shows it following your cursor, including outside the window, with a hint when releasing opens a new window.</orbit:note>
-      <orbit:note>On Windows, the dot shown in a space's card title when it has no icon now looks sharp at 100%, 125% and 150% scaling.</orbit:note>
-      <orbit:chromium>156.0.8078.100</orbit:chromium>
-      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612040445/Orbit-2026.12.4.0445-windows-x64-setup.exe" length="149954736" type="application/octet-stream" sparkle:edSignature="pXx85A1xR9xGV8+3mEKgBMhAQnPn0/wmCSNQ1NnYa2KZrxtj6GPCxihH1ZcUnRMhfXpi46/AEHnQy+QUPvM/Bw==" sparkle:os="windows-x64"></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: G/R0zNVU4IaUvdlnGnIEQ1KzPlswcWZFG+F1JO+Rcjy7ll6jCKrs6L3RCubOjb+BQUAheFKya8JQP0mqIgRqDw==
-length: 11596
+edSignature: V8Cc492zZR7rywXekloQObjeTTfP3tQ0xodeFybZNGEpK1KnZTBouBpc/R6uZUoL48EKy+hekf913Cx7A/d/AQ==
+length: 11015
 -->
