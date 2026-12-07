@@ -4,6 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Orbit updates</title>
     <item>
+      <title>Orbit 2026.12.7.0036 for Windows</title>
+      <pubDate>Mon, 07 Dec 2026 00:36:00 +0000</pubDate>
+      <sparkle:version>202612070036</sparkle:version>
+      <sparkle:shortVersionString>2026.12.7.0036</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0.19041</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/windows-v202612070036</sparkle:releaseNotesLink>
+      <orbit:note>Small fixes and improvements.</orbit:note>
+      <orbit:chromium>156.0.8078.100</orbit:chromium>
+      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612070036/Orbit-2026.12.7.0036-windows-x64-setup.exe" length="150121792" type="application/octet-stream" sparkle:edSignature="Bxtmf/Zxo4bBgZhI4EvPLKF47+FzMFoU1FkBiS+3cQYOIvhZ/JfXigwvi2pKpE7AeqpupwE377AnVkKm5NNsCA==" sparkle:os="windows-x64"></enclosure>
+    </item>
+    <item>
       <title>Orbit 2026.12.6.0806 for Windows</title>
       <pubDate>Sun, 06 Dec 2026 08:06:00 +0000</pubDate>
       <sparkle:version>202612060806</sparkle:version>
@@ -114,20 +125,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <orbit:chromium>156.0.8078.100</orbit:chromium>
       <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612032027/Orbit-2026.12.3.2027-windows-x64-setup.exe" length="149913680" type="application/octet-stream" sparkle:edSignature="0ff5O8ITyH9njxeWcwyDlcM3WLrQqI4lDXFs0T1rrMxMUXzTdwM1GCBZntznQjasNgSBNY3k1S0pRMzT7bcKBQ==" sparkle:os="windows-x64"></enclosure>
     </item>
-    <item>
-      <title>Orbit 2026.12.2.2140 — Windows preview</title>
-      <pubDate>Wed, 02 Dec 2026 21:40:00 +0000</pubDate>
-      <sparkle:version>202612022140</sparkle:version>
-      <sparkle:shortVersionString>2026.12.2.2140</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>10.0.19041</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/windows-v202612022140</sparkle:releaseNotesLink>
-      <orbit:note>Windows downloads of Orbit are now digitally signed, and the installer no longer carries the "unsigned preview" label.</orbit:note>
-      <orbit:note>The History page now shows every day you visited a page, so a page opened yesterday and again today appears under both days.</orbit:note>
-      <orbit:chromium>156.0.8078.100</orbit:chromium>
-      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612022140/Orbit-2026.12.2.2140-windows-x64-setup.exe" length="149885344" type="application/octet-stream" sparkle:edSignature="c3E6mBQhY2ZphaDSzsGCw8OJzYrS1bFQxBx5frnpPnFa2GNJdJdMsV3OWyXh7eMKmDiuwJtEd2ia1ufJh26SBg==" sparkle:os="windows-x64"></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RZE1SUkh1ktAwcRcqO5lkkSv2L10s03zoMhQ8Df7P/Fu4SILAeWDYzslXSwd/BcFeBPmwwuPgY1PGYjn9t1WCg==
-length: 12724
+edSignature: 2hUlEsmNhWQ+n7o/alSlmdxs3q9Ab9adra4ebHWLk0rH8Qy1aZucUHYx3qYFx+09CtInBnGIg3Reu/Gcs/BfAA==
+length: 12471
 -->
