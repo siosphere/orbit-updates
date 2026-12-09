@@ -4,6 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Orbit updates</title>
     <item>
+      <title>Orbit 2026.12.9.1156 for Windows</title>
+      <pubDate>Wed, 09 Dec 2026 11:56:00 +0000</pubDate>
+      <sparkle:version>202612091156</sparkle:version>
+      <sparkle:shortVersionString>2026.12.9.1156</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0.19041</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/windows-v202612091156</sparkle:releaseNotesLink>
+      <orbit:note scope="all">The address bar now leaves more space between the lock icon and the web address, so the lock no longer crowds the text.</orbit:note>
+      <orbit:note>Chromium updated to 156.0.8078.129 (from 156.0.8078.100).</orbit:note>
+      <orbit:note>The built-in browser engine is updated to a newer security release, which brings in the latest Chromium fixes.</orbit:note>
+      <orbit:chromium>156.0.8078.129</orbit:chromium>
+      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612091156/Orbit-2026.12.9.1156-windows-x64-setup.exe" length="150299112" type="application/octet-stream" sparkle:edSignature="LzR59+qYtj2pCxaJ6i6B9OT0V11mZp4+RS5DRWzYgiv+gkuieUcD+CMT7d7WTGPkrROvwd0V1am8OirA3nM0CQ==" sparkle:os="windows-x64"></enclosure>
+    </item>
+    <item>
       <title>Orbit 2026.12.8.2344 for Windows</title>
       <pubDate>Tue, 08 Dec 2026 23:44:00 +0000</pubDate>
       <sparkle:version>202612082344</sparkle:version>
@@ -104,20 +117,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <orbit:chromium>156.0.8078.100</orbit:chromium>
       <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612042208/Orbit-2026.12.4.2208-windows-x64-setup.exe" length="149953976" type="application/octet-stream" sparkle:edSignature="LOF+wd1Ags2gIfqDAKo7fYO081HHprh5Ac6uxsh7VYq4AnDfNdQ/2S9ynUj+pFG+/m3PuPGeST0OtB8dGdv7DA==" sparkle:os="windows-x64"></enclosure>
     </item>
-    <item>
-      <title>Orbit 2026.12.4.1807 for Windows</title>
-      <pubDate>Fri, 04 Dec 2026 18:07:00 +0000</pubDate>
-      <sparkle:version>202612041807</sparkle:version>
-      <sparkle:shortVersionString>2026.12.4.1807</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>10.0.19041</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/windows-v202612041807</sparkle:releaseNotesLink>
-      <orbit:note>signing in with an Office 365 work account should no longer fail with "account temporarily locked" after the password.</orbit:note>
-      <orbit:note>You can turn extensions off again on Windows, and the setting stays off after you restart Orbit.</orbit:note>
-      <orbit:chromium>156.0.8078.100</orbit:chromium>
-      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612041807/Orbit-2026.12.4.1807-windows-x64-setup.exe" length="149962088" type="application/octet-stream" sparkle:edSignature="JaVH9vC8ddMAbOzkVd3tEh33v3tuhocJiJk4/ckme2mkaJ0fMdFREHpstMNg2yQA40MYtEawj7fiONfCylY6DA==" sparkle:os="windows-x64"></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FOPP4IWc4HdHPa/95IruHTrnSvz9/68fuPoSp2ptU5je8TdEjf824PmD6kfs72d+GflCuzSXSCnKCZ77oFEbCw==
-length: 11126
+edSignature: X8pWlP8GE3YcuIcA6brJLArPZ/ilIsJ3TTxT/c4xaQ6sg40v1pepS8tNoH1/hTvuMZrWUI8TeCK2vlRvWklGDQ==
+length: 11242
 -->
