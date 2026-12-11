@@ -4,6 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Orbit updates</title>
     <item>
+      <title>Orbit 2026.12.11.1107</title>
+      <pubDate>Fri, 11 Dec 2026 11:07:00 +0000</pubDate>
+      <sparkle:version>202612111107</sparkle:version>
+      <sparkle:shortVersionString>2026.12.11.1107</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/v202612111107</sparkle:releaseNotesLink>
+      <orbit:note>You can minimize the floating video player and keep listening, then bring it back from the sidebar's media card or the View menu.</orbit:note>
+      <orbit:chromium>156.0.8078.129</orbit:chromium>
+      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612111107/Orbit-202612111107.zip" length="163231155" type="application/octet-stream" sparkle:edSignature="vqeQ1VHInBby9FPTzLbzvh7JAqODph9Xht38wH77fy1mkGWPA37XfyMd6b6oVgfiyms+5rcXDMCgEBBPFXGoBQ=="></enclosure>
+      <sparkle:deltas>
+        <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612111107/Orbit-202612111107-from-202612101852.delta" length="1682562" type="application/octet-stream" sparkle:deltaFrom="202612101852" sparkle:edSignature="rnu88LFBgRhQEsE0HNxscM2ggM9dKGo2vZO12BtK6okGYtFq0j2gKUasyZTtoplAhOenhyKZd1cGhFQ3TSNDCQ=="></enclosure>
+        <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612111107/Orbit-202612111107-from-202612100334.delta" length="1714030" type="application/octet-stream" sparkle:deltaFrom="202612100334" sparkle:edSignature="6x+OyWclg9ntbMavGs4vg1mT8INAnkbD0T/JJ0+iuc7MS/WkBuuqHZpFB9SeEkAL+dM8ByqQHldgnaLMyUeSBQ=="></enclosure>
+        <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612111107/Orbit-202612111107-from-202612091156.delta" length="1971114" type="application/octet-stream" sparkle:deltaFrom="202612091156" sparkle:edSignature="3Ho3jLeua/Yx5tSZYyOqhVLPhxXdFNWif49YQhzNsn5PKUA8WTdoYNi4y4hLUORXPboCpqOWcmY9XqEuP0pZAQ=="></enclosure>
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Orbit 2026.12.10.1852</title>
       <pubDate>Thu, 10 Dec 2026 18:52:00 +0000</pubDate>
       <sparkle:version>202612101852</sparkle:version>
@@ -153,27 +169,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612060032/Orbit-202612060032-from-202612041518.delta" length="3168622" type="application/octet-stream" sparkle:deltaFrom="202612041518" sparkle:edSignature="50X7bFexjnvws/1ofF6XlbVjB7iwkhk3qJXeK+aRLr9Ioy00oy8uMj5ndlT7nMNqtcXoyqTSSFBFWTSu0DclDw=="></enclosure>
       </sparkle:deltas>
     </item>
-    <item>
-      <title>Orbit 2026.12.5.0822</title>
-      <pubDate>Sat, 05 Dec 2026 08:22:00 +0000</pubDate>
-      <sparkle:version>202612050822</sparkle:version>
-      <sparkle:shortVersionString>2026.12.5.0822</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/v202612050822</sparkle:releaseNotesLink>
-      <orbit:note>On Mac, you can now drag to select text near the top of a web page without the window moving.</orbit:note>
-      <orbit:note>Mac tabs now keep the site's real icon when the icon queue is busy, instead of falling back to a generic /favicon.ico.</orbit:note>
-      <orbit:note>The Mac app no longer fails to open the Help menu's "Take the Tour" item, and the favicon fallback no longer triggers when the icon queue is full.</orbit:note>
-      <orbit:note>Favicons no longer get stuck on the globe when several tabs are waiting to retry loading the same site's icon.</orbit:note>
-      <orbit:chromium>156.0.8078.100</orbit:chromium>
-      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612050822/Orbit-202612050822.zip" length="163009574" type="application/octet-stream" sparkle:edSignature="Vyz2nQLAUq81JyPteak3xsCbQoYhASgDm2rkv1+IGdjD09d9UlNriilXAsbx1FUcAgKsh7cwNn10NDvU6FjvAg=="></enclosure>
-      <sparkle:deltas>
-        <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612050822/Orbit-202612050822-from-202612042342.delta" length="1957886" type="application/octet-stream" sparkle:deltaFrom="202612042342" sparkle:edSignature="s/irpHvnpLu3ItD0US6BSirIbxsPRpzJYbn70CvTD6duMS+ytQmZmFkGd88S221zaY/PfNy/BNTDjmY8pmVIBg=="></enclosure>
-        <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612050822/Orbit-202612050822-from-202612041518.delta" length="3089470" type="application/octet-stream" sparkle:deltaFrom="202612041518" sparkle:edSignature="RieuJCezG2DVexm6uc4tA6/TU5q/RT5WholVCRWr4h/iDSqP9iPQtNGK5BVh+OoO9tpHEo4cpoZIIJFGMJD5CQ=="></enclosure>
-        <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612050822/Orbit-202612050822-from-202612040445.delta" length="3186150" type="application/octet-stream" sparkle:deltaFrom="202612040445" sparkle:edSignature="EIs/1mu7EPsBay5IyLMS3Qn4dwm+rQPO105ZL7jJ2RYhvGq6SyUHEF4Ig2qqjM4rPZkuOTG/qTq+xcMKd6nlDg=="></enclosure>
-      </sparkle:deltas>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ENbC4dd08gKwWtBYDbisuQ1jSC1dRA8kUam1kf6GtAWXgi6kwknKxxtdxnp7KLMloRs6JpAD/mXdJLP/CkRcDQ==
-length: 22045
+edSignature: JjrcFMLZ5NuPyxfBfOo8LDpIVQRmnHfckkjm9eVTFqHyWpvFt76xNC1GSuWxZv9T4gfMVlxGYehFpvAuppSfCQ==
+length: 21613
 -->
