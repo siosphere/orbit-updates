@@ -10,8 +10,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <sparkle:shortVersionString>2026.12.16.0329</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/v202612160329</sparkle:releaseNotesLink>
-      <orbit:note scope="all">Full Widevine DRM Support through VMP Signing</orbit:note>
-      <orbit:note scope="all">Full Widevine DRM Support through VMP Signing</orbit:note>
+      <orbit:note scope="all">None 🤖 Generated with [Claude Code](https://claude.com/claude-code)</orbit:note>
+      <orbit:note scope="all">None 🤖 Generated with [Claude Code](https://claude.com/claude-code)</orbit:note>
       <orbit:chromium>156.0.8078.149</orbit:chromium>
       <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612160329/Orbit-202612160329.zip" length="163264821" type="application/octet-stream" sparkle:edSignature="MJ/E5ev2EslflsShuw9pkwpTLoklwgGYmIFP1RnKcc4I/ysOyo5gH/eai15aQ+y5Dj32wfm+nhowlxqjbB8DCg=="></enclosure>
       <sparkle:deltas>
