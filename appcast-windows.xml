@@ -4,6 +4,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Orbit updates</title>
     <item>
+      <title>Orbit 2026.12.16.2122 for Windows ARM64</title>
+      <pubDate>Wed, 16 Dec 2026 21:22:00 +0000</pubDate>
+      <sparkle:version>202612162122</sparkle:version>
+      <sparkle:shortVersionString>2026.12.16.2122</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0.19041</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/windows-v202612162122</sparkle:releaseNotesLink>
+      <orbit:note>Chromium 156.0.8078.149.</orbit:note>
+      <orbit:note>Orbit now has a Windows version for ARM64 PCs, with its own installer and automatic updates.</orbit:note>
+      <orbit:note>Fixed security problems in the libraries that handle web addresses, JSON and SQLite databases, and refreshed the website domain list.</orbit:note>
+      <orbit:note>On Windows, you can now type a name right away after creating a new folder, replacing its default name.</orbit:note>
+      <orbit:note>Dragging a tab on Windows now shows only the lifted tab row with its shadow, without a black box around it.</orbit:note>
+      <orbit:chromium>156.0.8078.149</orbit:chromium>
+      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612162122/Orbit-2026.12.16.2122-windows-arm64-setup.exe" length="136248512" type="application/octet-stream" sparkle:edSignature="liLGKWqOyI7DQvpgIDhbx1xK2JZ3CL1lWD/J+YsxVWuvfg7dzCqMY489Im+EGXEO+9Yhv0Jy3mtY2iAdmEL8Ag==" sparkle:os="windows-arm64"></enclosure>
+    </item>
+    <item>
       <title>Orbit 2026.12.16.2122 for Windows</title>
       <pubDate>Wed, 16 Dec 2026 21:22:00 +0000</pubDate>
       <sparkle:version>202612162122</sparkle:version>
@@ -119,6 +134,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: hIG/f2cOVROjZfq/LejvwtMn0e1dOH2wjuyWeWfibm7yN3voDBCBVb8FtN2Mbc5Y4MD00s90zZkbyIYwm+BQCg==
-length: 10685
+edSignature: HAYODtNqdBPtPuP/JUZ7qir6wOycUplolf0N5i3UUfJZtKdOpiMtQadqXcfLVx/1x/WKdCzwiPJvfiLNQ3Z5BA==
+length: 12201
 -->
