@@ -4,6 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Orbit updates</title>
     <item>
+      <title>Orbit 2026.12.16.1154 for Windows</title>
+      <pubDate>Wed, 16 Dec 2026 11:54:00 +0000</pubDate>
+      <sparkle:version>202612161154</sparkle:version>
+      <sparkle:shortVersionString>2026.12.16.1154</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0.19041</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/windows-v202612161154</sparkle:releaseNotesLink>
+      <orbit:note>Small fixes and improvements.</orbit:note>
+      <orbit:chromium>156.0.8078.149</orbit:chromium>
+      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612161154/Orbit-2026.12.16.1154-windows-x64-setup.exe" length="150184104" type="application/octet-stream" sparkle:edSignature="f7osAE86cpq18E8xQ1aRzL6EEvZ5JVdkpR8XDv1a0+gUoCeITKexvyd+Ob5+2Bd+zriYCcp1ZFtXZJF5/FVRBQ==" sparkle:os="windows-x64"></enclosure>
+    </item>
+    <item>
       <title>Orbit 2026.12.16.0411 for Windows</title>
       <pubDate>Wed, 16 Dec 2026 04:11:00 +0000</pubDate>
       <sparkle:version>202612160411</sparkle:version>
@@ -103,21 +114,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <orbit:chromium>156.0.8078.129</orbit:chromium>
       <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612100334/Orbit-2026.12.10.0334-windows-x64-setup.exe" length="150321448" type="application/octet-stream" sparkle:edSignature="i8RRdajLvR0WTw20GF+WvtKG2gmNndiDy8A4/iZZgO/dBG9TSUl/IBDjPckaXEKc6hFrBXNsO1cKmgvEw0z6DA==" sparkle:os="windows-x64"></enclosure>
     </item>
-    <item>
-      <title>Orbit 2026.12.9.1156 for Windows</title>
-      <pubDate>Wed, 09 Dec 2026 11:56:00 +0000</pubDate>
-      <sparkle:version>202612091156</sparkle:version>
-      <sparkle:shortVersionString>2026.12.9.1156</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>10.0.19041</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/windows-v202612091156</sparkle:releaseNotesLink>
-      <orbit:note scope="all">The address bar now leaves more space between the lock icon and the web address, so the lock no longer crowds the text.</orbit:note>
-      <orbit:note>Chromium updated to 156.0.8078.129 (from 156.0.8078.100).</orbit:note>
-      <orbit:note>The built-in browser engine is updated to a newer security release, which brings in the latest Chromium fixes.</orbit:note>
-      <orbit:chromium>156.0.8078.129</orbit:chromium>
-      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612091156/Orbit-2026.12.9.1156-windows-x64-setup.exe" length="150299112" type="application/octet-stream" sparkle:edSignature="LzR59+qYtj2pCxaJ6i6B9OT0V11mZp4+RS5DRWzYgiv+gkuieUcD+CMT7d7WTGPkrROvwd0V1am8OirA3nM0CQ==" sparkle:os="windows-x64"></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FWTJbG5Cc3gxjVh2cLJiVDjMRBf1wopuV8UUUnfbgwFPmEVPLaN6SORt1aSGV7xjjbRQvL9bkovFu/uAEGUTDw==
-length: 10513
+edSignature: vYjXiqZ9VKru/LuJc50FP13tgiAUz1G5Yjnvy4Aku26UOHO9fnplFLB4gA+TkXkAoCmx/6CGQ5YTjf33OLKTCQ==
+length: 10183
 -->
