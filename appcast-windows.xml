@@ -4,13 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Orbit updates</title>
     <item>
+      <title>Orbit 2026.12.16.0411 for Windows</title>
+      <pubDate>Wed, 16 Dec 2026 04:11:00 +0000</pubDate>
+      <sparkle:version>202612160411</sparkle:version>
+      <sparkle:shortVersionString>2026.12.16.0411</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0.19041</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/windows-v202612160411</sparkle:releaseNotesLink>
+      <orbit:note>Small fixes and improvements.</orbit:note>
+      <orbit:chromium>156.0.8078.149</orbit:chromium>
+      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612160411/Orbit-2026.12.16.0411-windows-x64-setup.exe" length="150206312" type="application/octet-stream" sparkle:edSignature="sLwq6xH7IFtWWdYbm2Xqk/3oDigRWBHzU71wMASQ9l9V5gImA3XHOHP/HcHFJkFHL1FAWLkSoogej+5N/59uCw==" sparkle:os="windows-x64"></enclosure>
+    </item>
+    <item>
       <title>Orbit 2026.12.16.0313 for Windows</title>
       <pubDate>Wed, 16 Dec 2026 03:13:00 +0000</pubDate>
       <sparkle:version>202612160313</sparkle:version>
       <sparkle:shortVersionString>2026.12.16.0313</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>10.0.19041</sparkle:minimumSystemVersion>
       <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/windows-v202612160313</sparkle:releaseNotesLink>
-      <orbit:note scope="all">None 🤖 Generated with [Claude Code](https://claude.com/claude-code)</orbit:note>
+      <orbit:note>Small fixes and improvements.</orbit:note>
       <orbit:chromium>156.0.8078.149</orbit:chromium>
       <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612160313/Orbit-2026.12.16.0313-windows-x64-setup.exe" length="150296936" type="application/octet-stream" sparkle:edSignature="3gPoFub+thf0Icmq2noO0D560neHQWU336M5xDR2ANbefw/QLuJ8VgRXTQjTE1eotAdaTNGul3Cq5pcmgH5FBg==" sparkle:os="windows-x64"></enclosure>
     </item>
@@ -105,19 +116,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       <orbit:chromium>156.0.8078.129</orbit:chromium>
       <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612091156/Orbit-2026.12.9.1156-windows-x64-setup.exe" length="150299112" type="application/octet-stream" sparkle:edSignature="LzR59+qYtj2pCxaJ6i6B9OT0V11mZp4+RS5DRWzYgiv+gkuieUcD+CMT7d7WTGPkrROvwd0V1am8OirA3nM0CQ==" sparkle:os="windows-x64"></enclosure>
     </item>
-    <item>
-      <title>Orbit 2026.12.8.2344 for Windows</title>
-      <pubDate>Tue, 08 Dec 2026 23:44:00 +0000</pubDate>
-      <sparkle:version>202612082344</sparkle:version>
-      <sparkle:shortVersionString>2026.12.8.2344</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>10.0.19041</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/windows-v202612082344</sparkle:releaseNotesLink>
-      <orbit:note>Launching Orbit a second time on Windows now asks before replacing an older running copy, instead of opening a second broken browser window.</orbit:note>
-      <orbit:chromium>156.0.8078.100</orbit:chromium>
-      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/windows-v202612082344/Orbit-2026.12.8.2344-windows-x64-setup.exe" length="150259624" type="application/octet-stream" sparkle:edSignature="RHZj2OMpdQLxqGfxrpjBma4EAe/LQUHJwFwuCSVEodi9LEzkVJ/oD8ZT1gDvfGkEPaV9liM+o2182uEpaQk5AQ==" sparkle:os="windows-x64"></enclosure>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ApffT4TDBVHk+ocf3a5fekz53WtO5sXsxXcjMAgfCSAODhvjfptX/J8pFFiezwbVVYtKjKE28h+CH4LwYF2tBw==
-length: 10674
+edSignature: FWTJbG5Cc3gxjVh2cLJiVDjMRBf1wopuV8UUUnfbgwFPmEVPLaN6SORt1aSGV7xjjbRQvL9bkovFu/uAEGUTDw==
+length: 10513
 -->
