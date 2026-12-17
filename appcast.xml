@@ -4,6 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Orbit updates</title>
     <item>
+      <title>Orbit 2026.12.17.1801</title>
+      <pubDate>Thu, 17 Dec 2026 18:01:00 +0000</pubDate>
+      <sparkle:version>202612171801</sparkle:version>
+      <sparkle:shortVersionString>2026.12.17.1801</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/v202612171801</sparkle:releaseNotesLink>
+      <orbit:note>Small fixes and improvements.</orbit:note>
+      <orbit:chromium>156.0.8078.149</orbit:chromium>
+      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612171801/Orbit-202612171801.zip" length="163307580" type="application/octet-stream" sparkle:edSignature="7MmmETYypP42MPKmB6Oi5r9FV5CjYcnWOAWsyTdwz90CO/NfSs7C2EId7zkcrpZ8N488hsmuGsmSaVchAlSVBg=="></enclosure>
+      <sparkle:deltas>
+        <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612171801/Orbit-202612171801-from-202612171029.delta" length="65502" type="application/octet-stream" sparkle:deltaFrom="202612171029" sparkle:edSignature="KLPv1VfTUBbT/Fc9Tws82Y1I/LiyhTb6Xb+34AgfNc1bYIz/ajOXuT87UfK8Dzt3YcZ1hNE+NqeEOHJHlXeHCg=="></enclosure>
+        <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612171801/Orbit-202612171801-from-202612162313.delta" length="1517414" type="application/octet-stream" sparkle:deltaFrom="202612162313" sparkle:edSignature="Gn/I6aA3dYHiVxHaDvgI/ybIh59kF6erafDoLXEB+0viqV5wToNt7Kmls1LzJ03zjFOlowtT7a4+Ig+PuE+mCQ=="></enclosure>
+        <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612171801/Orbit-202612171801-from-202612162122.delta" length="1572734" type="application/octet-stream" sparkle:deltaFrom="202612162122" sparkle:edSignature="7qf+KfZwiAj4HMpahKdEkOZ9D/JLdm5gE8UJ1g0zwcMduCV6EmGL4RyrIO+/RF2gqLUDuEStHCLlTRxZp7byAg=="></enclosure>
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Orbit 2026.12.17.1029</title>
       <pubDate>Thu, 17 Dec 2026 10:29:00 +0000</pubDate>
       <sparkle:version>202612171029</sparkle:version>
@@ -148,24 +164,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612140552/Orbit-202612140552-from-202612111107.delta" length="1172954" type="application/octet-stream" sparkle:deltaFrom="202612111107" sparkle:edSignature="mECc3tmlAT5k6h3BCKOwiqPCNiPi6pQpIR88B1y0PpzonEoKrAddp2i76be/pz1rHMCKWrZtAKJfgjftg/u6Dw=="></enclosure>
       </sparkle:deltas>
     </item>
-    <item>
-      <title>Orbit 2026.12.12.2241</title>
-      <pubDate>Sat, 12 Dec 2026 22:41:00 +0000</pubDate>
-      <sparkle:version>202612122241</sparkle:version>
-      <sparkle:shortVersionString>2026.12.12.2241</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/siosphere/orbit-updates/releases/tag/v202612122241</sparkle:releaseNotesLink>
-      <orbit:note>Small fixes and improvements.</orbit:note>
-      <orbit:chromium>156.0.8078.129</orbit:chromium>
-      <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612122241/Orbit-202612122241.zip" length="163235102" type="application/octet-stream" sparkle:edSignature="Bglcr43ih0TX4QnxBoEmAcNOfGhoNLDEEylpCTM4wmig3ciHpX6EH48RFAVhk1PxaFcLoEJZbuwmsJw1p9PJCg=="></enclosure>
-      <sparkle:deltas>
-        <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612122241/Orbit-202612122241-from-202612120606.delta" length="1172142" type="application/octet-stream" sparkle:deltaFrom="202612120606" sparkle:edSignature="KOW2RN44GVhFOXC2mUEQ2rsnva3rGI1IUXI8k/Dktr0uUctirCe7ru4gVHprDPTt7E8WEkxsp1e1kelEaKUXDg=="></enclosure>
-        <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612122241/Orbit-202612122241-from-202612111107.delta" length="1173582" type="application/octet-stream" sparkle:deltaFrom="202612111107" sparkle:edSignature="Mxx7gyqajckrBza7rD8GxhBgM7L7Nc8L4LSuRcBJoqvmvaduCaVwIZD5MXXaOgeuvx2pzc2gwXs7hltZG7b1AA=="></enclosure>
-        <enclosure url="https://github.com/siosphere/orbit-updates/releases/download/v202612122241/Orbit-202612122241-from-202612101852.delta" length="1835146" type="application/octet-stream" sparkle:deltaFrom="202612101852" sparkle:edSignature="/hCnvFWNBjvAi+F3ta2QebdSGlBb2J98jnSn9uJcg07DcRw2FOsi+hE+OnCXkF0Yz/HIdlFztIBaDIBM10ZKCA=="></enclosure>
-      </sparkle:deltas>
-    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FGMP87iJdDrYXqMe9Dwy49bg0jfOYwbSGPl/DM941zhplXblMuNl4RGWNMwpo11nXN9GhsyzbuTCbFXT4F19Dg==
-length: 20651
+edSignature: sXsUjngjsPE4pYzFwUIJN8shB/8GbK0ZzxOX0hz1YwCJyxK0F0pqWNODN7xZb+UQ5mKPeN8fS3nxqoxQhQ46Ag==
+length: 20649
 -->
